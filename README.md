@@ -81,17 +81,3 @@ escribe la app (el hangar) van en `data/`, o en la carpeta que indique la variab
 | `GET /api/avion/<icao24>?callsign=` | Modelo, matrícula, foto y ruta origen → destino |
 | `GET /api/limites` | Rangos válidos de radio y velocidad |
 
-## Personalización (opcional)
-
-Copia `personalizacion.example.json` como `personalizacion.json` en la raíz y edítalo:
-
-- `titulo`: lo que sale en la cabecera.
-- `felicitacion`: encabezado, nombre, dedicatoria y firma de un mensaje que se abre con el
-  botón 🎂 del pie. Quita este bloque (o el archivo entero) y el botón desaparece.
-
-- `hangar`: `true` activa el hangar: avistar aviones del radar (botón 📷 AVISTAR de la ficha) y
-  coleccionarlos por modelo, con rarezas e insignias. Sin acceso restringido: cualquiera con la URL
-  puede verlo y avistar. Sin esta opción, no hay hangar. Los avistamientos se guardan en
-  `data/hangar.db` (o en `DATOS_DIR`): para hacer copia de seguridad basta con copiar ese archivo.
-
-`personalizacion.json` no se sube a git. Los cambios se ven al recargar la página, sin reiniciar.
