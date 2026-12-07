@@ -1,4 +1,4 @@
-# ✈ Air Radar — Pedro
+# ✈ Air Radar
 
 Radar en tiempo real de los aviones que pasan cerca de casa, con estética de HUD.
 Datos de [OpenSky Network](https://opensky-network.org/); modelo y ruta del avión de [adsbdb](https://www.adsbdb.com/) y [hexdb.io](https://hexdb.io/); fotos de airport-data.com y [Planespotters.net](https://www.planespotters.net/) (con crédito al autor);
