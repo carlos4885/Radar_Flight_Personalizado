@@ -1,0 +1,22 @@
+# Claves privadas
+.env
+.env.*
+!.env.example
+
+# Personalización (título, felicitación): solo en tu servidor
+personalizacion.json
+
+# Datos generados (Pokédex...)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
